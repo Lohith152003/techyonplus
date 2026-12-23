@@ -1,0 +1,8 @@
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated profiling outputs (keep folder, ignore generated files)
+output/*
+!output/.gitkeep
