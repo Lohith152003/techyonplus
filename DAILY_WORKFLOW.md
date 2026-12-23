@@ -57,8 +57,8 @@ Follow these 5 small steps each day so every session ends with working code on G
 - [x] **Day 1:** Set up project folders, Python 3.15 `.venv`, `requirements.txt`, and `README.md`.
 - [x] **Day 2:** Build `profiler/attach.py` using `python -m profiling.sampling attach --collapsed` and verify on a live PID.
 - [x] **Day 3:** Install `fastapi` and `uvicorn` into `.venv`, and create `target_app/app.py` with a `/health` endpoint and a `/cpu-spike` endpoint.
-- [ ] **Day 4 (Next):** Add `/event-loop-block` (sync `time.sleep` / `json.loads` inside `async def`) and `/memory-leak` endpoints to `target_app/app.py`.
-- [ ] **Day 5:** Upgrade `profiler/attach.py` with `--async-aware`, `--all-threads` (`-a`), and `--rate` (`-r`) flags (verified against `attach --help`), and profile `target_app`.
+- [x] **Day 4:** Add `/event-loop-block` (sync `time.sleep` / `json.loads` inside `async def`) and `/memory-leak` endpoints to `target_app/app.py`.
+- [ ] **Day 5 (Next):** Upgrade `profiler/attach.py` with `--async-aware`, `--all-threads` (`-a`), and `--rate` (`-r`) flags (verified against `attach --help`), and profile `target_app`.
 - [ ] **Day 6:** Add unit tests in `tests/test_attach.py` for CLI validation, folder creation, and error formatting.
 
 ### Week 2 — Async-Aware Parser, Blocker Detector & Static Flamegraph UI
