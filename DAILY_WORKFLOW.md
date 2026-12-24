@@ -59,10 +59,10 @@ Follow these 5 small steps each day so every session ends with working code on G
 - [x] **Day 3:** Install `fastapi` and `uvicorn` into `.venv`, and create `target_app/app.py` with a `/health` endpoint and a `/cpu-spike` endpoint.
 - [x] **Day 4:** Add `/event-loop-block` (sync `time.sleep` / `json.loads` inside `async def`) and `/memory-leak` endpoints to `target_app/app.py`.
 - [x] **Day 5:** Upgrade `profiler/attach.py` with `--async-aware`, `--all-threads` (`-a`), and `--rate` (`-r`) flags (verified against `attach --help`), and profile `target_app`.
-- [ ] **Day 6 (Next):** Add unit tests in `tests/test_attach.py` for CLI validation, folder creation, and error formatting.
+- [x] **Day 6:** Add unit tests in `tests/test_attach.py` for CLI validation, folder creation, and error formatting.
 
 ### Week 2 — Async-Aware Parser, Blocker Detector & Static Flamegraph UI
-- [ ] **Day 7:** Build `profiler/parser.py` to parse folded stack lines (`output/*.txt`) into structured JSON (top functions, total samples, thread/async breakdown).
+- [ ] **Day 7 (Next):** Build `profiler/parser.py` to parse folded stack lines (`output/*.txt`) into structured JSON (top functions, total samples, thread/async breakdown).
 - [ ] **Day 8:** Add a `sys.monitoring` / event-loop lag detector prototype (`profiler/blocker_detector.py`) that flags tasks blocking >20ms.
 - [ ] **Day 9:** Build a simple FastAPI backend endpoint in `profiler/server.py` to serve parsed profile JSON from `output/`.
 - [ ] **Day 10:** Scaffold the frontend (`dashboard/`) with React and integrate `d3-flame-graph` to render a static folded profile.
